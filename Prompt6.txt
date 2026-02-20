@@ -1,0 +1,20 @@
+Q: How can a while loop be used for data validation when collecting input?
+
+A:
+While loops are useful for data validation when collecting input because they allow
+for an infinite amount of attempts to find valid data while collecting input from files or a user.
+The loop can be set to a condition "while input invalid, try again", allowing for the repeated excecution of code for 
+validating input without failing or otherwise mishandling the data. A simple example of using a while loop for input 
+validiation for something like creating a password might look like this:
+
+while True: 
+  password = input("Enter a password with at least 6 characters")
+  if len(password) >= 6:
+    # excecute whatever code to accept and store password
+    break
+  else:
+    print("Password too short try again")
+
+This block can handle as many invalid password entries as the user could possibly input without accepting it and when
+a password with a valid length is entered it will break and excecute whatever needs to happen next.
+    

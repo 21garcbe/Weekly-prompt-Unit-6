@@ -1,3 +1,4 @@
+
 Q: How can a while loop be used for data validation when collecting input?
 
 A:
